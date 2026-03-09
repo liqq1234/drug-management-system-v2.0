@@ -1,0 +1,47 @@
+# ========== Java (Spring Boot) ==========
+drug-core-server/target/
+drug-core-server/.idea/
+drug-core-server/*.iml
+drug-core-server/.settings/
+drug-core-server/.classpath
+drug-core-server/.project
+
+# ========== Node.js (Vue 3) ==========
+drug-management-ui/node_modules/
+drug-management-ui/dist/
+drug-management-ui/.env.local
+drug-management-ui/.env.*.local
+drug-management-ui/npm-debug.log*
+drug-management-ui/yarn-debug.log*
+drug-management-ui/yarn-error.log*
+drug-management-ui/.pnpm-debug.log*
+
+# ========== IDE & Editor ==========
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+
+# ========== System Files ==========
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ========== OS specific ==========
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ========== Agent & Reference ==========
+参考源码/
+.agent/
+.windsurf/
+openspec/
+logs/
+*.log
